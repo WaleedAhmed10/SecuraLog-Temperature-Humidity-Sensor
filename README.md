@@ -1,6 +1,6 @@
 # SecuraLog Temperature & Humidity Sensor
 
-Connects to a any temperature & humidity sensor, shows live readings, and saves them to daily CSV files (opens in Excel).
+Connects to any temperature & humidity sensor, shows live readings, and saves them to daily CSV files (opens in Excel).
 
 ## Features
 
